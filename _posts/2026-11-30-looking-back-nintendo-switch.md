@@ -8,7 +8,7 @@ layout: post
 date: 2026-11-30 13:10:27 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117707039551923245
 ---
 
 Back in 2023, during my internship, I had saved enough money that would finally let me fulfill one of my lifetime dreams: buying my own videogame console with my own money.

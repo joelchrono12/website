@@ -41,4 +41,4 @@ I have to say that you shouldn't expect some sort of epic finale here. When comp
 
 It's definitely worth a read and I'm kinda curious about the rest of the Rama series. I have heard very mixed things about it though, and I know Clarke didn't write them himself, so yeah, I'm more than happy with the mystery we get on this one.
 
-This is day 73 of [#100DaysToOffload](https://100DaysToOffload.com)
+This is day 76 of [#100DaysToOffload](https://100DaysToOffload.com)
