@@ -37,7 +37,7 @@ In any case, here's another month that flew by, but that doesn't mean that thing
 
 ## Podcasts
 
-Honestly my podcasting has been greatly diminished this year, and this is only a reflection of that. I didn't even listen to five different things this time around, no *Wold 359* of *Dungeons and Daddies* so, yeah.
+Honestly my podcasting has been greatly diminished this year, and this is only a reflection of that. I didn't even listen to five different things this time around, no *Wolf 359* or *Dungeons and Daddies* so, yeah.
 
 - **Into the Aether** - Lots of talk on *Fire Emblem Fortune's Weave* and *Ocarina of Time Remake*, I have thankfully stayed strong through it all!
 
