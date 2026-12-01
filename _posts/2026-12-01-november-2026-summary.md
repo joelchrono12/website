@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-01 12:10:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117712582306673257
 image: "assets/img/blogs/2026-12-01-banner.webp"
 ---
 
