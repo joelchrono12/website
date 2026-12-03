@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-03 12:05:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117723752237608436
 ---
 
 
@@ -38,7 +38,7 @@ Then I read the posts themselves, and they feel weird,  writing like some sort o
 
 But then I keep reading the posts themselves, and I notice all the human things: complaints about AI, there's a NoAI button, the site is part of a NoAI webring, and they have a post talking about using em dashes despite AI. Then I realize we actually kind of share similar styles,I also write assuming a lot of things.
 
-And the ultimate proof of humanity: they have a retro handheld device.
+And the ultimate proof of humanity: they have a retrogaming handheld.
 
 So, basically, the only real reason I suspected they would be AI, **is because I couldn't take a compliment from a stranger**, I guess I didn't know how to handle it. And I was also jealous of the CSS and the title format they prefer, so yep, silly me.
 
