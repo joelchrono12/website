@@ -37,7 +37,7 @@ The artist keeps oversexualizing all the women and giving them nothing but mothe
 
 Many of these complaints are valid for me too, some of them feel taken out of proportion, and some I don't really care much at all.
 
-I have [already written]() [confessions]() in the past, talking about things that go against my ideals, and that I use anyway. For the most part, everyone has to make sacrifices in one way or another. We live in a corrupted world, and we are faced with difficult choices.
+I have [already written](https://joelchrono.xyz/blog/confessions-from-a-linux-user/) [confessions](https://joelchrono.xyz/blog/more-confessions-from-a-foss-enthusiast/) in the past, talking about things that go against my ideals, and that I use anyway. For the most part, everyone has to make sacrifices in one way or another. We live in a corrupted world, and we are faced with difficult choices.
 
 I bought a Nintendo Switch 2, even though I'm aware of Game Key Cards being bad for preservation, even though I know they sue even fan games made with love, and despite the fact that some of the developers there have expressed some support for AI usage.
 
