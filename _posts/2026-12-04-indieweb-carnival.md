@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-04 10:15:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117728951843723022
 ---
 
 Oh look what is this, a prompt for the [IndieWeb Carnival](https://indieweb.org/IndieWeb_Carnival) by [V.H. Vivaldi](https://vhbelvadi.com/indieweb-carnival-makers) that I am actually participating on? What is going on here?
