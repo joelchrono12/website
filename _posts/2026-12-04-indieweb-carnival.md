@@ -23,7 +23,7 @@ The software world right now is a huge example of this, so much so I won't even 
 
 Like everyone loves Lord of the Rings right? right? oh wait Tolkien was catholic and stated that his faith influenced his work? and this fantastical race is actually a reflection of this real life people so it's also racist?
 
-But what if I choose something more modern like *<insert classic sci-fi author here>*?
+But what if I choose something more modern like `(insert classic sci-fi author here)`?
 
 Oh what? they were racist, misogynist, supremacist, communist, fascist, capitalist, socialist, something-ist? Even that one feminist female author isn't feminist enough?
 
