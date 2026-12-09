@@ -5,11 +5,10 @@ description: I had one of the most intense days at work, and it was followed by 
 tags: work life personal
 permalink: /blog/hectic-workday-chill-evening/
 layout: post
-date: 2026-12-07 08:30:00 -0600
+date: 2026-12-09 08:30:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
-
+com_id: 117756872153096825
 ---
 
 Work was absolutely crazy yesterday. I wanted to get home and sleep, but I still decided to write about how things went.
