@@ -6,9 +6,10 @@ tags: gaming ramble
 permalink: /blog/monster-hunter-season/
 layout: post
 date: 2026-12-11 10:30:00 -0600
+updated: 2026-12-11 15:50:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117768922795855611
 image: "assets/img/blogs/2026-12-11-monster-hunter.webp"
 ---
 
