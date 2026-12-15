@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-15 16:00:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117792605476951159
 ---
 
 My reading has been all over the place this second half of the year. I think this has to be the first actual fantasy book I read since I started this blog.
