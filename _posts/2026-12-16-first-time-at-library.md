@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-16 12:00:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117797364406558363
 ---
 
 Yesterday I read a rather fun post from Josh about [his beef with his local library](https://espressotonic.beehiiv.com/p/i-m-beefing-with-the-library)---which made me want to finally go ahead and give the one at my city a visit---perhaps I'll have some beef with it myself! I thought.
@@ -35,7 +35,7 @@ And don't get me wrong, this is all on me. Of course a small library in a small 
 
 Eventually I found something closer to literature and fiction works I cared about. There were lots of old tomes that seemed to be from the 50s. It was definitely interesting in its way though, dusty encyclopedias, detective fiction anthologies, yellowed pages everywhere. Almost all of it was in hardcover format and heavy.
 
-The only book I opened during my visit turned out to be a copy of *Selecciones de Reader's Digest* from 1958, one of multiple volumes in that shelf. It's the Spanish version of [*Reader's Digest Selections*](). It contained the stories: *The Enemy Below* by D.A. Rayner, *Love is Eternal* by Irving Stone, *A Genius in the Family* by Hiram Percy Maxim, and *A Single Pebble*, by John Hersey. The originals in English are actually in different volumes, which I found curious. The yellowed pages, the drawn illustrations, and a cool graphic pattern on the hardcover with no letters in sight (it was all on the spine) was rather nifty.
+The only book I opened during my visit turned out to be a copy of *Selecciones de Reader's Digest* from 1958, one of multiple volumes in that shelf. It's the Spanish version of [*Reader's Digest Selections*](https://en.wikipedia.org/wiki/Reader's_Digest_Condensed_Books). It contained the stories: *The Enemy Below* by D.A. Rayner, *Love is Eternal* by Irving Stone, *A Genius in the Family* by Hiram Percy Maxim, and *A Single Pebble*, by John Hersey. The originals in English are actually in different volumes, which I found curious. The yellowed pages, the drawn illustrations, and a cool graphic pattern on the hardcover with no letters in sight (it was all on the spine) was rather nifty.
 
 It was a bit overwhelming to find that well, most of the library had a lot of the same brown/red/dark green hardcover volumes of anthologies, academical works and the like. It was difficult to find stuff by reading those spines too, since they were all in smaller font sizes than what modern books often have. It was neat to see the texts displayed horizontally though, if only I could actually read what they said.
 
