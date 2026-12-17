@@ -2,13 +2,13 @@
 title: Another phone scared me
 header: Another phone scared me
 description: My sister's old phone stopped connecting to the internet, and she asked me for help to repair it, I ended up going to a repair shop to see if they could help
-tags: reading life
+tags: tech life storytime
 permalink: /blog/another-phone-scared-me/
 layout: post
 date: 2026-12-17 12:30:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117803114841559578
 ---
 
 Do not worry, this time it was not my phone! Unlike on [previous](/blog/my-phone-scared-me/) [occasions](/blog/my-phone-scared-me-(again)).
