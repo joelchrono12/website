@@ -4,10 +4,11 @@ header: Dedicember - Internet Friends
 description: I couldn't dedicate this post to a single person, so I wrote about a lot of people! I hope they forgive me
 permalink: /blog/dedicember-internet-friends/
 layout: post
+tags: internet community
 date: 2026-12-17 18:20:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117804484359691930
 ---
 
 This one challenge by Robert Birming is despicable. Forcing me to choose ONE blogger out of all the friends I got? I refuse. I would link to all of them if I could. so instead, I'm going to write some words for them right here, right now. The order is alphabetical to avoid any hard feelings!
