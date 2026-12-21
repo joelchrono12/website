@@ -8,7 +8,7 @@ layout: post
 date: 2026-12-21 13:40:00 -0600
 host: fosstodon.org
 username: joel
-com_id: idcomments
+com_id: 117826018853316586
 image: "assets/img/blogs/2026-12-21-podcasts.webp"
 ---
 
@@ -101,7 +101,9 @@ There are many others, I'll just put the playtime in 2026, and the total in pare
 
 ## Final thoughts
 
-If I'm honest I'm still unsure of what the future of my podcasting journey looks like, I feel like they were more present during my University days, where I would often walk to and from there for at least an hour or so each day, but with work, and my bus commute, I prefer to do a more active activity!
+I listened to a total of 339 hours of podcasts! that's barely half of what I did in 2025 (575h), and a lot less than 2024 (739h).
+
+If I'm honest I'm still unsure of what the future of my podcasting journey looks like, I feel like they were more present during my University days, where I would often walk to and from there for at least an hour or so each day, but with work, and my bus commute, I prefer to do a more active hobby now...
 
 And of course, bundles with my bible reading, I do both reading and listening at once, the time I used to spend listening to videos or podcasts is now shared with that, and music, of course!
 
