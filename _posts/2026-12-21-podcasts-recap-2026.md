@@ -105,7 +105,7 @@ I listened to a total of 339 hours of podcasts! that's barely half of what I did
 
 If I'm honest I'm still unsure of what the future of my podcasting journey looks like, I feel like they were more present during my University days, where I would often walk to and from there for at least an hour or so each day, but with work, and my bus commute, I prefer to do a more active hobby now...
 
-And of course, bundles with my bible reading, I do both reading and listening at once, the time I used to spend listening to videos or podcasts is now shared with that, and music, of course!
+And of course, this doesn't take into account my my bible reading---I do both reading and listening at once---so the time I used to spend listening to videos or podcasts is now shared with that, and music, of course!
 
 In any case, I definitely listened to a bunch of great episodes and there's plenty of variety here, so I hope you find something you may enjoy as well!
 
