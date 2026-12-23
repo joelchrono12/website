@@ -9,6 +9,10 @@ date: 2026-12-04 10:15:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117728951843723022
+mentions:
+  - author: Thomas Rigby 
+    title: "Weeknotes: 2026-W49"
+    url: https://thomasrigby.com/posts/2026-w49/
 ---
 
 Oh look what is this, a prompt for the [IndieWeb Carnival](https://indieweb.org/IndieWeb_Carnival) by [V.H. Vivaldi](https://vhbelvadi.com/indieweb-carnival-makers) that I am actually participating on? What is going on here?

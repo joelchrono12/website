@@ -9,6 +9,13 @@ date: 2026-10-15 12:40:00 -0600
 host: fosstodon.org
 username: "joel"
 com_id: 117446406307919241
+mentions:
+  - title: My Favorite Blog Posts of 2026
+    url: https://discardpile.pika.page/posts/my-favorite-blog-posts-of-2026
+    author: Kyle
+  - title: practice imagination everywhere
+    author: Imperfect
+    url: https://imperfect.bearblog.dev/practice-imagination-everywhere/
 ---
 
 I have come to the realization that I could keep going with life as it is right now and be just fine. I have a decent job, I get to save a lot living with my parents. I get to play games and read and have most basic needs fulfilled...

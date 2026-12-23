@@ -9,6 +9,10 @@ date: 2026-11-30 13:10:27 -0600
 host: fosstodon.org
 username: joel
 com_id: 117707039551923245
+mentions:
+  - author: Wouter Groeneveld
+    title: Favourites of November 2026
+    url: https://brainbaking.com/post/2026/12/november-2026/
 ---
 
 Back in 2023, during my internship, I had saved enough money that would finally let me fulfill one of my lifetime dreams: buying my own videogame console with my own money.

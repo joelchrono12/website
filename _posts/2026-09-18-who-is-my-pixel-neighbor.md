@@ -15,6 +15,9 @@ mentions:
 - author: njms
   title: This website exists in a place
   url: https://www.njms.ca/articles/web-geographies
+- author: Ariadne
+  title: Week Notes - Sep 08 to Sep 27 2026
+  url: https://noisydeadlines.net/week-notes-sep-08-to-sep-27-2026
 ---
 
 A couple weeks ago I got an email from a guy named Oleh, mentioning that they added me to a new website/project called [Pixel Area](https://pxlarea.com), it is a 100x100 field of pixels, each of which can link to the blog or personal website of whoever claims it first.

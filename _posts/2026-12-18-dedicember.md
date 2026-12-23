@@ -9,6 +9,16 @@ date: 2026-12-17 18:20:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117804484359691930
+mentions:
+  - author: Elena
+    title: "Weeknotes - W51/2026 (No.17)"
+    url: https://theresmiling.eu/blog/2026/12/weeknotes-2026-51.html
+  - author: Bobby Hiltz
+    title: "Dedicember"
+    url: https://bobbyhiltz.com/posts/blog/2026/12/dedicember/index.html
+  - author: Andreas
+    title: "Linkdump Now 138"
+    url: https://82mhz.net/posts/2026/12/linkdump-no-138/
 ---
 
 This one challenge by Robert Birming is despicable. Forcing me to choose ONE blogger out of all the friends I got? I refuse. I would link to all of them if I could. so instead, I'm going to write some words for them right here, right now. The order is alphabetical to avoid any hard feelings!

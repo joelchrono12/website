@@ -10,6 +10,16 @@ updated: 2026-10-01 20:19:00 -0600
 host: fosstodon.org
 username: "joel"
 com_id: 117366495373879933
+mentions:
+  - author: Clayton Errington
+    title: Week Notes 40
+    url: https://claytonerrington.com/blog/2026-w40/
+  - author: James G.
+    title: IndieWebFiction Carnival September 2026 Roundup
+    url: https://jamesg.blog/2026/10/13/iwfc-sep-2026-roundup
+  - author: Elena
+    title: Weeknotes W40/2026 (No. 6)
+    url: https://theresmiling.eu/blog/2026/10/weeknotes-2026-40.html
 ---
 
 Here is my late entry for the IndieWeb Fiction Carnival for September! 

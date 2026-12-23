@@ -12,8 +12,11 @@ GEM
       http_parser.rb (~> 0)
     erb (6.1.0)
     eventmachine (1.2.7)
+    ffi (1.17.4)
     ffi (1.17.4-x86_64-linux-gnu)
     forwardable-extended (2.6.0)
+    google-protobuf (4.37.1)
+      rake (~> 13.3)
     google-protobuf (4.37.1-x86_64-linux-gnu)
       rake (~> 13.3)
     http_parser.rb (0.8.1)
@@ -70,6 +73,8 @@ GEM
     rexml (3.5.1)
     rouge (4.7.0)
     safe_yaml (1.0.5)
+    sass-embedded (1.109.0-aarch64-linux-android)
+      google-protobuf (~> 4.31)
     sass-embedded (1.109.0-x86_64-linux-gnu)
       google-protobuf (~> 4.31)
     terminal-table (3.0.2)
@@ -78,6 +83,7 @@ GEM
     webrick (1.9.2)
 
 PLATFORMS
+  aarch64-linux-android
   x86_64-linux
 
 DEPENDENCIES

@@ -10,6 +10,13 @@ host: fosstodon.org
 username: joel
 com_id: 117680933328039626
 image: "assets/img/blogs/2026-11-25/hyrule-castle.jpg"
+mentions:
+  - title: Week Notes - 2026-48
+    url: www.jamesleighton.com/week-notes/2026/48
+    author: James Leighton
+  - title: "Odds & Ends: November 28th, 2026"
+    author: Brandon's Journal
+    url: https://brandons-journal.com/post/odds-ends-november-28th-2026
 ---
 
 I was at the top of a tower---I could see quite far away. The familiar castle on one side, mountains upon mountains, on the other. I knew I had unfinished business, I wanted to see what was behind the unexplored, hidden by the hills on the horizon.

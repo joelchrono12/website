@@ -9,6 +9,11 @@ date: 2026-12-03 12:05:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117723752237608436
+mentions:
+  - title: Robots
+    author: Joris van Dijk
+    url: https://jorisvandijk.com/posts/robot/
+
 ---
 
 

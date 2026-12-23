@@ -16,6 +16,9 @@ mentions:
   - author: Thomas Rigby
     title: "Weeknotes: 2026-W38"
     url: https://thomasrigby.com/posts/2026-w38/
+  - author: Clayton Errington
+    title: Week Notes - w39
+    url: https://claytonerrington.com/blog/2026-w39/
 ---
 
 Scrolling through the timeline, these are only a few of the things I've seen today, people on different perspectives and paths, perhaps someone...

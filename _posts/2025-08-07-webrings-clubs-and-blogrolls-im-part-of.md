@@ -14,7 +14,9 @@ mentions:
     - url: https://thetangent.space/2025/digest34/
       title: Weekly digest 34
       author: The Tangeng Space
-
+    - title: namedrops from fans
+      author: Imperfect
+      url: https://imperfect.bearblog.dev/namedrops-from-fans/
 ---
 
 One of the always ongoing quests of mine consists of keeping all my urls up to date. After almost 5 years of blogging, I've changed my domain name a few times, from just my `.netlify.app` subdomain, to`joelchrono12.ml`, to `joelchrono12.xyz` to the cleaner and shorter `joelchrono.xyz` of today.

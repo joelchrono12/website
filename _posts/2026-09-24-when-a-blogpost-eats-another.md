@@ -9,6 +9,10 @@ date: 2026-09-24 20:42:07 -0600
 host: fosstodon.org
 username: joel
 com_id: 117329541111835006
+mentions:
+- author: Clayton Errington
+  title: Week Notes - w39
+  url: https://claytonerrington.com/blog/2026-w39/
 ---
 
 I was halfway through writing a pretty interesting blogpost today. Some thoughts about all the science fiction films I've watched this year! It's seriously so much I realized I should probably save it for the end of the year.

@@ -19,6 +19,12 @@ mentions:
 - author: Rob Fahrni
   url: https://rob.crabapples.net/2026/03/28/saturday-morning-coffee.html
   title: Saturday Morning Coffee
+- author: Axxuy
+  url: https://axxuy.com/blog/2026/november-writing-month-2026/
+  title: November Writing Month
+- author: Unattributed
+  title: Polish is for desks, right?
+  url: https://unattributed.cc/2026/10/30/polish-is-for-desks-right/
 ---
 
 Every day I am more and more annoyed by the way some of the blogs I have followed for *years* have started to "get with the times" or "catch up" on using *those* "tools" to "improve" their blogging in one way or another.

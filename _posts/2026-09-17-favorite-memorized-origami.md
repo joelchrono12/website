@@ -11,6 +11,10 @@ host: fosstodon.org
 username: joel
 com_id: 117288024578515017
 image: "assets/img/blogs/2026-09-17-banner.webp"
+mentions:
+ - author: Bojidar
+   title: Week notes, week 1339
+   url: https://bojidar-bg.dev/blog/weeknotes-1339/
 ---
 
 As my blog has developed over time, somehow I ended up writing about reading, videogames and technology above all, but the J in my logo is themed after folded paper for a reason.

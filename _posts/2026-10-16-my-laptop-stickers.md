@@ -10,6 +10,10 @@ host: fosstodon.org
 username: "joel"
 image: "assets/img/blogs/2026-10-16-laptop-stickers.webp"
 com_id: 117451760569319490
+mentions:
+ - url: https://theresmiling.eu/blog/2026/10/laptop-stickers
+   author: Elena
+   title: Stickers on my laptop
 ---
 
 I saw Wouter going mad for stickers to put on [his laptop](https://brainbaking.com/post/2026/10/what-is-a-man-laptop-stickers-part-deux/) and I decided I would do the same!

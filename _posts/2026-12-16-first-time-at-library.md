@@ -9,6 +9,10 @@ date: 2026-12-16 12:00:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117797364406558363
+mentions:
+  - url: https://rldane.space/for-the-love-of-the-library.html
+    author: R.L. Dane
+    title: For The Love of the Library
 ---
 
 Yesterday I read a rather fun post from Josh about [his beef with his local library](https://espressotonic.beehiiv.com/p/i-m-beefing-with-the-library)---which made me want to finally go ahead and give the one at my city a visit---perhaps I'll have some beef with it myself! I thought.
