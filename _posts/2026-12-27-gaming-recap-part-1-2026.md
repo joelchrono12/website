@@ -9,6 +9,7 @@ date: 2026-12-27 09:00:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117859443366547166
+image: "assets/img/blogs/2026-12-27-banner.webp"
 ---
 
 Wow, this year was sure interesting! I honestly had no idea about what would be the best way for me to talk about the games I played and all of that. I was considering a return to the simpler "favorite games" format, without having to acknowledge absolutely everything gaming related in my life, but after checking again [my previous year's gaming recap](/blog/gaming-recap-2025), I figured it was pretty fitting if maybe a little overwhelming. I'll add images this time to break up the wall of text, and split it into multiple parts. Right now, just an overview!
