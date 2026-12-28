@@ -1,11 +1,11 @@
 ---
 title: Gaming Recap 2026 - Part 2
 header: Gaming Recap 2026 - Part 2
-description: descriptions
+description: Here is the list of games I played, some statistics and my purchases during this year, second part of my gaming recap for 2026
 tags: gaming recap
 permalink: /blog/gaming-recap-2026-part-2/
 layout: post
-date: 2026-12-27 09:50:48 -0600
+date: 2026-12-27 18:30:48 -0600
 host: fosstodon.org
 username: joel
 com_id: 117861112293504176
