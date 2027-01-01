@@ -6,6 +6,7 @@ tags: gaming recap
 permalink: /blog/gaming-recap-2026-part-3/
 layout: post
 date: 2026-12-29 15:30:48 -0600
+updated: 2026-12-30 09:00:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117872920977633749
@@ -18,7 +19,7 @@ To make things easy for myself, I have decided to have four lists! My top 5 comp
 
 That way I get to feature many more titles here than otherwise, I guess, and talk about many games which I didn't get to finish, even when my playtime with them was kind of huge.
 
-Make sure to also check [part 1](/blog/gaming-recap-2026-part-1/) and [part 2](blog/gaming-recap-2026-part-2/) of this recap as well?
+Make sure to also check [part 1](/blog/gaming-recap-2026-part-1/) and [part 2](blog/gaming-recap-2026-part-2/) of this recap as well!
 
 Let's get started!
 
@@ -139,7 +140,7 @@ To be honest, it simply got kinda overwhelming and the battles were a bit long t
 
 Now, here is where the completed games actually begin! All of these are awesome on their own right, but I decided to divide the games based on retro and modern, just because!
 
-### 5. Final Fantasy IV
+### 5. [Final Fantasy IV](/blog/final-fantasy-iv/)
 
 ![](/assets/img/blogs/2026-12-29/ffiv.webp)
 
@@ -150,7 +151,7 @@ I started to play this since 2022, and really loved it whenever I jumped back in
 
 Still, that final battle was simply amazing. The whole game has some fantastic graphical upgrades on the PSP release, with extra effects to all the magical attack, and that excellent soundtrack during the whole thing. This was an absolute delight despite the grindy and repetitive combat.
 
-### 4. Resident Evil 1
+### 4. [Resident Evil 1](/blog/resident-evil/)
 
 ![](/assets/img/blogs/2026-12-29/re.webp)
 
@@ -160,7 +161,7 @@ I truly enjoyed myself going through this (although I played the sequel first). 
 
 I praised this enough in the review I wrote, so make sure to check that out, and the game itself too, it's really not bad at all once you are used to the tank controls.
 
-### 3. Castlevania Symphony of the Night
+### 3. [Castlevania Symphony of the Night](/blog/castlevania-sotn/)
 
 ![](/assets/img/blogs/2026-12-29/sotn.webp)
 
@@ -170,7 +171,7 @@ I didn't think I'd actually click with Castlevania as much as I did in this game
 
 I shouldn't be surprised, to be honest, this is an excellent title. Yes it gets a little bit of a difficulty spike, but you can just cheese everything in a variety of ways and have your own fun. A fantastic game for sure.
 
-### 2. Resident Evil 2
+### 2. [Resident Evil 2](/blog/resident-evil-2/)
 
 ![](/assets/img/blogs/2026-12-29/re2.webp)
 
@@ -180,7 +181,7 @@ This was the first game I completed in the series, and it really managed to surp
 
 After all this time, this classic remains a joy, and I am glad I gave it a go for the Low Key Game Club earlier in the year. A game with a lot of replayability and challenge to it, that I may revisit at some point!
 
-### 1. Metroid Prime Remastered
+### 1. [Metroid Prime Remastered](/blog/metroid-prime-remastered/)
 
 ![](/assets/img/blogs/2026-12-29/mp.webp)
 
@@ -197,7 +198,7 @@ It was an absolute delight to play, probably the best gaming experience of the y
 
 What even is a modern game? I honestly don't know. It's pretty much anything from 2010 onwards? To be honest I just based everything on vibes and such, there are ZERO INCONSISTENCIES HERE.
 
-### 5. Gris
+### 5. [Gris](/blog/gris/)
 
 ![](/assets/img/blogs/2026-12-29/gris.webp)
 
@@ -207,7 +208,7 @@ On here, we follow blue-haired a girl dealing with loss, the world is a blank ca
 
 Finishing it in less than three days, every step of the journey was absolutely worth it. It was short, but it definitely sticks with you, and even if the mechanics themselves weren't that unique, the art and animation alone carries it to new heights.
 
-### 4. Emio: The Smiling Man
+### 4. [Emio: The Smiling Man](/blog/emio-the-smiling-man/)
 
 ![](/assets/img/blogs/2026-12-29/emio.webp)
 
@@ -217,7 +218,7 @@ This is a murder mystery story where we get to play a junior detective in Japan.
 
 This mystery is truly fantastic, even if mechanically speaking there isn't much to talk about, the writing and the presentation of this (which is published by Nintendo despite its heavy themes and all) are out of this world for a genre that is often considered kind of cheap and boring to look at.
 
-### 3. Metal Gear Solid: Peace Walker
+### 3. [Metal Gear Solid: Peace Walker](/blog/metal-gear-solid-peace-walker/)
 
 ![](/assets/img/blogs/2026-12-29/pw.webp)
 
@@ -229,7 +230,7 @@ This game looks absolutely terrific on the PSP, with graphics that blew me away,
 
 Simply perfect, and holding up well after all this time. The design of its level-based structure fit my commutes perfectly, I genuinely can't complain about it, other than the control scheme affected by the PSP's lack of a second analog stick, I guess.
  
-### 2. Hades
+### 2. [Hades](/blog/hades/)
 
 ![](/assets/img/blogs/2026-12-29/hades.webp)
 
@@ -241,7 +242,7 @@ I played this for a couple years, and it always felt pretty cool to play. The wr
 
 Definitely worth a look if you have somehow missed it after all these years, I am curious about the sequel, but I want to focus on the games I'm already playing for now...
 
-### 1. Outer Wilds
+### 1. [Outer Wilds](/blog/outer-wilds/)
 
 ![](/assets/img/blogs/2026-12-29/ow.webp)
 
@@ -259,9 +260,49 @@ Outer Wilds is my game of the year, it is likely to have been my game of the yea
 
 ## Final thoughts
 
-And well, the year is pretty much over now!
+And well, the year is pretty much over now! Here's a TL;DR:
 
-That was quite the list, twenty games that I enjoyed quite a lot during the year, some of which will still see some playtime for 2027! The rest to be shelved at last, marked as completed (but some may be revisited nonetheless.
+**Top 5 ongoing games:**
+1. Breath of the Wild 
+2. Silksong
+3. Crosscode 
+4. Final Fantasy VI
+5. Slice & Dice
+
+**Top 5 started games**
+1. Fire Emblem Awakening 
+2. Ocarina of Time 3D
+3. Monster Hunter Wilds 
+4. Tomodachi Life Living the Dream
+5. Donkey Kong '94
+
+**Top 5 retro games**
+1. Metroid Prime Remastered
+2. Resident Evil 2
+3. Castlevania Symphony of the Night 
+4. Resident Evil 
+5. Final Fantasy IV
+
+**Top 5 modern games**
+1. Outer Wilds
+2. Hades
+3. Metal Gear Solid Peace Walker 
+4. Emio The Smiling Man
+5. Gris
+
+
+That was quite the list, twenty games that ended up as my favorites, some of which will still see some playtime for 2027! The rest to be shelved at last, marked as completed (but some may be revisited nonetheless).
+
+Honourable mentions! Completed, incompleted, doesn't matter:
+
+- Strange Jigsaws
+- Monument Valley Trilogy
+- Against the Storm
+- Peak
+- Meccha Chameleon 
+- Grapple Dog
+- UFO 50
+- Queen's Domain
 
 The journey was all over the place, but at the end of the day, isn't that the point? I still managed to finish more games than the previous year, I started a bunch more, and continued to make progress in some long-term titles.
 
