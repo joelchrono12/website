@@ -5,7 +5,7 @@ description: Before we get started with the year, here's a little overview of wh
 tags: monthly
 permalink: /blog/december-2026-summary/
 layout: post
-date: 2027-01-01 12:20:57 -0600
+date: 2027-01-01 22:15:00 -0600
 host: fosstodon.org
 username: joel
 com_id: 117889849910073052
