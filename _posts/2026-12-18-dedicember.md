@@ -19,6 +19,9 @@ mentions:
   - author: Andreas
     title: "Linkdump Now 138"
     url: https://82mhz.net/posts/2026/12/linkdump-no-138/
+  - author: Ariadne
+    title: Week Notes - Dec 05 to Dec 28 2026
+    url: https://noisydeadlines.net/week-notes-dec-05-to-dec-28-2026
 ---
 
 This one challenge by Robert Birming is despicable. Forcing me to choose ONE blogger out of all the friends I got? I refuse. I would link to all of them if I could. so instead, I'm going to write some words for them right here, right now. The order is alphabetical to avoid any hard feelings!

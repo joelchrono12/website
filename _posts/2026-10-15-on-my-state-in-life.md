@@ -16,6 +16,9 @@ mentions:
   - title: practice imagination everywhere
     author: Imperfect
     url: https://imperfect.bearblog.dev/practice-imagination-everywhere/
+  - title: "Doing or being: what makes a good life? (part 10)"
+    author: Tracy Durnell
+    url: https://tracydurnell.com/2026/12/31/what-makes-a-good-life/
 ---
 
 I have come to the realization that I could keep going with life as it is right now and be just fine. I have a decent job, I get to save a lot living with my parents. I get to play games and read and have most basic needs fulfilled...
