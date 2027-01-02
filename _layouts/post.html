@@ -28,7 +28,6 @@ layout: default
 {{ content }}
 <aside class="blog-data">
 	<span>Written by <a href="https://joelchrono.xyz" rel="me" class="p-author h-card">joelchrono</a>.</span>
-	<span class="bubbles-vote" data-url="{{ site.url }}{{ page.permalink }}"></span>
 	<span class="tags"><a class="u-url" href={{ page.url }}>🔗 permalink</a></span>
 </aside>
 
@@ -75,6 +74,9 @@ layout: default
 <span class="updoot" data-emoji="🔥"></span>
 <span class="updoot" data-emoji="🤣"></span>
 <span class="updoot" data-emoji="🤔"></span>
+</div>
+<div style="display: flex; justify-content: center;">
+<span class="bubbles-vote" data-url="https://joelchrono.xyz{{ page.permalink }}"></span>
 </div>
 <section>
 <h2 id="comments">Comments</h2> 

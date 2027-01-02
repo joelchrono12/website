@@ -718,15 +718,9 @@ font-style: italic;
 
 }
 
-span.bubbles-vote{
+.bubbles-vote{
 	margin-top: 0 !important;
-	margin-right: auto;
 }
-span.bubbles-vote *{
-	font-family: inherit !important;
-	font-size: inherit !important;
-}
-
 .bubbles-vote-btn{
 	--bt-fg: var(--text) !important;
 	--bt-accent: var(--accent) !important;
