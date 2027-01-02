@@ -7,7 +7,9 @@ layout: default
 {% capture time_words %}
 {{count_words | divided_by: 5}}
 {% endcapture %}
-<script src="https://cdn.jsdelivr.net/gh/welpo/iine@main/iine.mini.js"></script>
+{% comment %}<script src="https://cdn.jsdelivr.net/gh/welpo/iine@main/iine.mini.js"></script>{% endcomment %}
+<script src="https://bubbles.town/vote.js" defer></script>
+<script src="https://neatstats.net/updoot.js" defer></script>
 <aside class="blog-data">
 	<span>📆 <time class="dt-published" datetime="{{ page.date }}">{{ page.date | date_to_string }}</time></span>
 	{% if page.updated %}
@@ -25,10 +27,11 @@ layout: default
 <article class="e-content">
 {{ content }}
 <aside class="blog-data">
-	<span>Written by <a href="https://joelchrono.xyz" rel="me" class="p-author h-card">joelchrono</a>.</span><span class="bubbles-vote" data-url="{{ site.url }}{{ page.permalink }}"></span>
+	<span>Written by <a href="https://joelchrono.xyz" rel="me" class="p-author h-card">joelchrono</a>.</span>
+	<span class="bubbles-vote" data-url="{{ site.url }}{{ page.permalink }}"></span>
 	<span class="tags"><a class="u-url" href={{ page.url }}>🔗 permalink</a></span>
 </aside>
-<script src="https://bubbles.town/vote.js" defer></script>
+
 
 {% assign page_url = page.url | replace: '/$', '' %}
 {% assign page_url_slash = page_url | append: '/' %}
@@ -66,6 +69,13 @@ layout: default
 </article>
 {% endif %}
 </article>
+<div style="display: flex; justify-content: center;">
+<span class="updoot" data-emoji="❤️"></span>
+<span class="updoot" data-emoji="🙂"></span>
+<span class="updoot" data-emoji="🔥"></span>
+<span class="updoot" data-emoji="🤣"></span>
+<span class="updoot" data-emoji="🤔"></span>
+</div>
 <section>
 <h2 id="comments">Comments</h2> 
 <p>If you have something to say, leave a comment, or <a href="/contact">contact me</a> ✉️ instead</p>
